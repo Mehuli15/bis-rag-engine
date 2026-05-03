@@ -1,0 +1,10 @@
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+pdfplumber
+rank-bm25
+streamlit
+rank_bm25
+tqdm
+torch --index-url https://download.pytorch.org/whl/cpu
